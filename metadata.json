@@ -1,0 +1,7 @@
+{
+  "name": "Alemax Cyber Shop",
+  "description": "A modern, gaming-inspired web application for Alemax Cyber Shop, featuring gaming zone bookings, jersey shop, printing services, and an admin dashboard.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
